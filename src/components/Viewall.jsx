@@ -1,8 +1,10 @@
 import React from 'react'
+import Navbar from './Navbar'
 
 const Viewall = () => {
     return (
         <div>
+            <Navbar/>
             <div className="container">
                 <div className="row">
                     <div className="col col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
@@ -84,7 +86,7 @@ const Viewall = () => {
                                     <td>98745</td>
                                 </tr>
                                 <tr>
-                                    <th scope="row"></th>
+                                    <th scope="row">9</th>
                                     <td>Jithlekshmi</td>
                                     <td>REC293</td>
                                     <td>TL</td>
